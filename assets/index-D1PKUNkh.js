@@ -1,0 +1,1 @@
+import{t as e}from"./computer2-1Pa_fF8b.js";e();
